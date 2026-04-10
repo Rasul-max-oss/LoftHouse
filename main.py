@@ -13,5 +13,8 @@ while True:
     else:
         print(f"Поздравляем! Вы угадали число {number} за {attempts} попыток.")
         break
+    #добавление сохранения попыток в файл
+    with open("attempts.txt", "a") as file:    
+        file.write(f"Число: {number}, Попытки: {attempts}\n")
     
 
