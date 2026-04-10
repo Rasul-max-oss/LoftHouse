@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoftHouse — Жилой комплекс</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="/" class="logo">
+                <span class="logo__title">LoftHouse</span>
+                <span class="logo__subtitle">жилой комплекс</span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">О комплексе</a></li>
+                    <li class="nav__item"><a href="#district" class="nav__link">Район</a></li>
+                    <li class="nav__item"><a href="#catalog" class="nav__link">Каталог квартир</a></li>
+                    <li class="nav__item"><a href="#mortgage" class="nav__link">Ипотека</a></li>
+                    <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__bg"></div>
+            <div class="hero__overlay"></div>
+            <div class="container hero__container">
+                <h1 class="hero__title">Жилой комплекс<br>в историческом центре</h1>
+                <a href="#scroll" class="hero__scroll">
+                    <svg width="24" height="36" viewBox="0 0 24 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="1" y="1" width="22" height="34" rx="11" stroke="#D4A574" stroke-width="2"/>
+                        <circle cx="12" cy="12" r="3" fill="#D4A574"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="hero__footer">
+                <div class="container hero__footer-container">
+                    <a href="https://yandex.ru/maps/-/CLv5mJQO" class="hero__contact" target="_blank" rel="noopener">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 1C6.13 1 3 4.13 3 8c0 5.25 7 11 7 11s7-5.75 7-11c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" fill="currentColor"/>
+                        </svg>
+                        <span>Наб. реки Фонтанки 10-15</span>
+                    </a>
+                    <a href="tel:+78121234567" class="hero__contact">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17.43 12.97l-3.2-1.42a1.5 1.5 0 00-1.83.45l-1.2 1.5a7.45 7.45 0 01-3.7-3.7l1.5-1.2a1.5 1.5 0 00.45-1.83L8.03 3.57A1.5 1.5 0 006.55 2.6L3.84 3.37a2 2 0 00-1.36 2.15 14.5 14.5 0 0011 11 2 2 0 002.15-1.36l.77-2.71a1.5 1.5 0 00-.97-1.48z" fill="currentColor"/>
+                        </svg>
+                        <span>8 (812) 123-45-67</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="about">
+            <div class="container features__container">
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="28" width="32" height="4" rx="1" stroke="#D4A574" stroke-width="2"/>
+                            <line x1="8" y1="32" x2="8" y2="38" stroke="#D4A574" stroke-width="2"/>
+                            <line x1="32" y1="32" x2="32" y2="38" stroke="#D4A574" stroke-width="2"/>
+                            <line x1="4" y1="38" x2="36" y2="38" stroke="#D4A574" stroke-width="2" stroke-dasharray="2 2"/>
+                            <path d="M24 8C22 8 20 10 20 14C20 18 22 20 24 20C26 20 28 18 28 14C28 10 26 8 24 8Z" stroke="#D4A574" stroke-width="2"/>
+                            <line x1="4" y1="24" x2="4" y2="28" stroke="#D4A574" stroke-width="2"/>
+                            <line x1="2" y1="24" x2="6" y2="24" stroke="#D4A574" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <p class="feature-card__text">Рядом исторические<br>парки и скверы</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="8" width="12" height="32" rx="1" stroke="#D4A574" stroke-width="2"/>
+                            <rect x="24" y="14" width="16" height="26" rx="1" stroke="#D4A574" stroke-width="2"/>
+                            <rect x="11" y="12" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <rect x="11" y="18" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <rect x="11" y="24" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <rect x="11" y="30" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <rect x="28" y="18" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <rect x="28" y="24" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <rect x="28" y="30" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <rect x="34" y="18" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <rect x="34" y="24" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <rect x="34" y="30" width="3" height="3" rx="0.5" fill="#D4A574"/>
+                            <circle cx="42" cy="38" r="3" stroke="#D4A574" stroke-width="1.5"/>
+                            <path d="M42 36V38" stroke="#D4A574" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <p class="feature-card__text">Полностью<br>обустроенный</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="24" cy="40" rx="16" ry="3" stroke="#D4A574" stroke-width="2"/>
+                            <path d="M24 12C24 12 20 18 20 22C20 26.4 21.8 30 24 30C26.2 30 28 26.4 28 22C28 18 24 12 24 12Z" stroke="#D4A574" stroke-width="2"/>
+                            <path d="M16 14C16 14 12 18 12 22C12 26.4 13.8 30 16 30" stroke="#D4A574" stroke-width="2"/>
+                            <path d="M32 14C32 14 36 18 36 22C36 26.4 34.2 30 32 30" stroke="#D4A574" stroke-width="2"/>
+                            <path d="M8 8C8 8 12 12 12 16" stroke="#D4A574" stroke-width="2" stroke-dasharray="2 2"/>
+                            <path d="M40 8C40 8 36 12 36 16" stroke="#D4A574" stroke-width="2" stroke-dasharray="2 2"/>
+                            <path d="M24 4C24 4 20 8 20 12" stroke="#D4A574" stroke-width="2" stroke-dasharray="2 2"/>
+                            <path d="M24 4C24 4 28 8 28 12" stroke="#D4A574" stroke-width="2" stroke-dasharray="2 2"/>
+                        </svg>
+                    </div>
+                    <p class="feature-card__text">10 фонтанов<br>на территории</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="16" cy="24" r="10" stroke="#D4A574" stroke-width="2"/>
+                            <circle cx="34" cy="24" r="10" stroke="#D4A574" stroke-width="2"/>
+                            <circle cx="16" cy="24" r="4" stroke="#D4A574" stroke-width="2"/>
+                            <circle cx="34" cy="24" r="4" stroke="#D4A574" stroke-width="2"/>
+                            <path d="M6 38H42" stroke="#D4A574" stroke-width="2"/>
+                            <line x1="16" y1="14" x2="16" y2="10" stroke="#D4A574" stroke-width="2"/>
+                            <line x1="34" y1="14" x2="34" y2="10" stroke="#D4A574" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <p class="feature-card__text">6 км<br>велодорожек</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
