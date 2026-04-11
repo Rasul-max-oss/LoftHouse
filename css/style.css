@@ -709,8 +709,8 @@ ul {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    max-width: 90vw;
-    max-height: 90vh;
+    max-width: 95vw;
+    max-height: 95vh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -739,8 +739,8 @@ ul {
     background: rgba(212, 165, 116, 0.2);
     border: 1px solid rgba(212, 165, 116, 0.3);
     border-radius: 50%;
-    width: 48px;
-    height: 48px;
+    width: 56px;
+    height: 56px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -765,7 +765,7 @@ ul {
 
 .modal__image {
     max-width: 100%;
-    max-height: calc(90vh - 60px);
+    max-height: calc(95vh - 60px);
     object-fit: contain;
     border-radius: 4px;
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
