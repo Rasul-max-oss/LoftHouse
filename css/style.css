@@ -579,6 +579,12 @@ ul {
     }
 }
 
+@media (max-width: 960px) {
+    .cta__success p {
+        font-size: 20px;
+    }
+}
+
 @media (max-width: 600px) {
     .cta__form {
         flex-direction: column;
@@ -586,6 +592,75 @@ ul {
 
     .cta__input {
         width: 100%;
+    }
+
+    .cta__success p {
+        font-size: 18px;
+    }
+
+    .cta__success span {
+        font-size: 13px;
+    }
+}
+
+/* ===== CTA Success ===== */
+
+.cta__success {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.cta__success svg {
+    opacity: 0;
+    transform: scale(0);
+}
+
+.cta__success p,
+.cta__success span {
+    opacity: 0;
+}
+
+.cta__success p {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-gold);
+    margin: 0;
+}
+
+.cta__success span {
+    font-size: 14px;
+    color: var(--color-text);
+}
+
+@keyframes successAppear {
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes iconPop {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+    60% {
+        transform: scale(1.15);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes textFadeIn {
+    to {
+        opacity: 1;
     }
 }
 
