@@ -223,6 +223,124 @@ ul {
     .hero__title {
         margin-bottom: 40px;
     }
+
+    .hero {
+        min-height: 80vh;
+    }
+
+    .hero__container {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .apartments__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .apartment-card__img img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+
+    .hero__container {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .hero__title {
+        margin-bottom: 30px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .apartment-card__img img {
+        height: 180px;
+    }
+
+    .features {
+        padding: 40px 0;
+    }
+
+    .features__container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .feature-card__text {
+        font-size: 14px;
+    }
+
+    .video-preview__play svg {
+        width: 56px;
+        height: 56px;
+    }
+
+    .cta {
+        padding: 40px 0;
+    }
+
+    .cta__container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .cta__left {
+        width: 100%;
+    }
+
+    .cta__title {
+        font-size: 24px;
+        margin-bottom: 8px;
+    }
+
+    .cta__privacy-alt {
+        max-width: 100%;
+        font-size: 11px;
+    }
+
+    .cta__form {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .cta__input {
+        width: 100%;
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    .cta__button {
+        width: 100%;
+        padding: 14px 24px;
+    }
+
+    .cta__success p {
+        font-size: 18px;
+        padding: 0 16px;
+    }
+
+    .cta__success span {
+        font-size: 13px;
+        padding: 0 24px;
+    }
+
+    .cta__success svg {
+        width: 40px;
+        height: 40px;
+    }
 }
 
 /* ===== Features ===== */
@@ -576,30 +694,6 @@ ul {
 
     .cta__button {
         width: 100%;
-    }
-}
-
-@media (max-width: 960px) {
-    .cta__success p {
-        font-size: 20px;
-    }
-}
-
-@media (max-width: 600px) {
-    .cta__form {
-        flex-direction: column;
-    }
-
-    .cta__input {
-        width: 100%;
-    }
-
-    .cta__success p {
-        font-size: 18px;
-    }
-
-    .cta__success span {
-        font-size: 13px;
     }
 }
 
@@ -1047,4 +1141,24 @@ ul {
 .video-wrapper video {
     border-radius: 4px;
     box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Reduced Motion ===== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .hero__scroll {
+        animation: none;
+    }
 }
