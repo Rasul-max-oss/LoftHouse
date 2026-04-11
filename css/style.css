@@ -427,9 +427,24 @@ ul {
 }
 
 .district-map__iframe-wrapper {
+    position: relative;
     border-radius: 4px;
     overflow: hidden;
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.district-map__iframe-wrapper::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(26, 31, 46, 0.45);
+    pointer-events: none;
+    z-index: 2;
+    transition: opacity 0.3s ease;
+}
+
+.district-map__iframe-wrapper:hover::after {
+    opacity: 0;
 }
 
 .district-map__iframe-wrapper iframe {
@@ -437,12 +452,6 @@ ul {
     width: 100%;
     height: 450px;
     border: none;
-    filter: grayscale(30%) contrast(1.05);
-    transition: filter 0.3s ease;
-}
-
-.district-map__iframe-wrapper iframe:hover {
-    filter: grayscale(0%) contrast(1);
 }
 
 @media (max-width: 768px) {
