@@ -264,5 +264,142 @@
         </div>
     </footer>
 
+    <!-- Модальное окно для просмотра изображений -->
+    <div class="modal" id="imageModal">
+        <div class="modal__overlay" id="modalOverlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" id="modalClose" aria-label="Закрыть">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M8 8L24 24M24 8L8 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <button class="modal__nav modal__nav--prev" id="modalPrev" aria-label="Предыдущее изображение">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M15 6L9 12L15 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <img src="" alt="" class="modal__image" id="modalImage">
+            <button class="modal__nav modal__nav--next" id="modalNext" aria-label="Следующее изображение">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <p class="modal__caption" id="modalCaption"></p>
+        </div>
+    </div>
+
+    <script>
+        // Получаем нужные элементы
+        var modal = document.getElementById('imageModal');
+        var modalImage = document.getElementById('modalImage');
+        var modalCaption = document.getElementById('modalCaption');
+        var modalOverlay = document.getElementById('modalOverlay');
+        var modalClose = document.getElementById('modalClose');
+        var modalPrev = document.getElementById('modalPrev');
+        var modalNext = document.getElementById('modalNext');
+
+        // Собираем все карточки квартир
+        var cards = document.querySelectorAll('.apartment-card');
+        var images = [];
+        var currentIndex = 0;
+
+        // Заполняем массив данными из карточек
+        for (var i = 0; i < cards.length; i++) {
+            var img = cards[i].querySelector('img');
+            var label = cards[i].querySelector('.apartment-card__label');
+            images.push({
+                src: img.src,
+                alt: img.alt,
+                title: label.textContent
+            });
+        }
+
+        // Функция открытия модального окна
+        function openModal(index) {
+            currentIndex = index;
+            modalImage.src = images[index].src;
+            modalImage.alt = images[index].alt;
+            modalCaption.textContent = images[index].title;
+            modal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+            updateButtons();
+        }
+
+        // Функция закрытия модального окна
+        function closeModal() {
+            modal.style.display = 'none';
+            document.body.style.overflow = '';
+        }
+
+        // Обновляем видимость кнопок навигации
+        function updateButtons() {
+            if (currentIndex === 0) {
+                modalPrev.style.visibility = 'hidden';
+            } else {
+                modalPrev.style.visibility = 'visible';
+            }
+
+            if (currentIndex === images.length - 1) {
+                modalNext.style.visibility = 'hidden';
+            } else {
+                modalNext.style.visibility = 'visible';
+            }
+        }
+
+        // Переход к предыдущему изображению
+        function showPrev() {
+            if (currentIndex > 0) {
+                currentIndex--;
+                modalImage.src = images[currentIndex].src;
+                modalImage.alt = images[currentIndex].alt;
+                modalCaption.textContent = images[currentIndex].title;
+                updateButtons();
+            }
+        }
+
+        // Переход к следующему изображению
+        function showNext() {
+            if (currentIndex < images.length - 1) {
+                currentIndex++;
+                modalImage.src = images[currentIndex].src;
+                modalImage.alt = images[currentIndex].alt;
+                modalCaption.textContent = images[currentIndex].title;
+                updateButtons();
+            }
+        }
+
+        // Вешаем обработчики на карточки
+        for (var i = 0; i < cards.length; i++) {
+            cards[i].addEventListener('click', function(e) {
+                e.preventDefault();
+                var idx = Array.prototype.indexOf.call(cards, this);
+                openModal(idx);
+            });
+        }
+
+        // Закрытие по кнопке
+        modalClose.addEventListener('click', closeModal);
+
+        // Закрытие по клику на оверлей
+        modalOverlay.addEventListener('click', closeModal);
+
+        // Навигация
+        modalPrev.addEventListener('click', showPrev);
+        modalNext.addEventListener('click', showNext);
+
+        // Закрытие по Escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+            if (e.key === 'ArrowLeft') {
+                showPrev();
+            }
+            if (e.key === 'ArrowRight') {
+                showNext();
+            }
+        });
+    </script>
+
 </body>
 </html>
