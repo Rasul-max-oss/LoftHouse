@@ -832,7 +832,7 @@ ul {
         max-height: calc(92vh - 70px);
     }
 
-    .video-wrapper iframe {
+    .video-wrapper video {
         height: 400px !important;
     }
 }
@@ -874,7 +874,7 @@ ul {
         max-width: 98vw;
     }
 
-    .video-wrapper iframe {
+    .video-wrapper video {
         height: 250px !important;
     }
 }
@@ -922,7 +922,7 @@ ul {
         max-width: 100vw;
     }
 
-    .video-wrapper iframe {
+    .video-wrapper video {
         height: 200px !important;
     }
 }
@@ -935,7 +935,7 @@ ul {
     justify-content: center;
 }
 
-.video-wrapper iframe {
+.video-wrapper video {
     border-radius: 4px;
     box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
 }
