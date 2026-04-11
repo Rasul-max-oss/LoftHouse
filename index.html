@@ -303,21 +303,21 @@
 
     <script>
         // ===== МОДАЛЬНОЕ ОКНО ДЛЯ ИЗОБРАЖЕНИЙ =====
-        var modal = document.getElementById('imageModal');
-        var modalImage = document.getElementById('modalImage');
-        var modalCaption = document.getElementById('modalCaption');
-        var modalOverlay = document.getElementById('modalOverlay');
-        var modalClose = document.getElementById('modalClose');
-        var modalPrev = document.getElementById('modalPrev');
-        var modalNext = document.getElementById('modalNext');
+        let modal = document.getElementById('imageModal');
+        let modalImage = document.getElementById('modalImage');
+        let modalCaption = document.getElementById('modalCaption');
+        let modalOverlay = document.getElementById('modalOverlay');
+        let modalClose = document.getElementById('modalClose');
+        let modalPrev = document.getElementById('modalPrev');
+        let modalNext = document.getElementById('modalNext');
 
-        var cards = document.querySelectorAll('.apartment-card');
-        var images = [];
-        var currentIndex = 0;
+        let cards = document.querySelectorAll('.apartment-card');
+        let images = [];
+        let currentIndex = 0;
 
-        for (var i = 0; i < cards.length; i++) {
-            var img = cards[i].querySelector('img');
-            var label = cards[i].querySelector('.apartment-card__label');
+        for (let i = 0; i < cards.length; i++) {
+            let img = cards[i].querySelector('img');
+            let label = cards[i].querySelector('.apartment-card__label');
             images.push({
                 src: img.src,
                 alt: img.alt,
@@ -374,10 +374,10 @@
             }
         }
 
-        for (var i = 0; i < cards.length; i++) {
+        for (let i = 0; i < cards.length; i++) {
             cards[i].addEventListener('click', function(e) {
                 e.preventDefault();
-                var idx = Array.prototype.indexOf.call(cards, this);
+                let idx = Array.prototype.indexOf.call(cards, this);
                 openModal(idx);
             });
         }
@@ -395,14 +395,14 @@
         });
 
         // ===== МОДАЛЬНОЕ ОКНО ДЛЯ ВИДЕО =====
-        var videoModal = document.getElementById('videoModal');
-        var videoModalOverlay = document.getElementById('videoModalOverlay');
-        var videoModalClose = document.getElementById('videoModalClose');
-        var videoWrapper = document.getElementById('videoWrapper');
-        var playButton = document.querySelector('.video-preview__play');
+        let videoModal = document.getElementById('videoModal');
+        let videoModalOverlay = document.getElementById('videoModalOverlay');
+        let videoModalClose = document.getElementById('videoModalClose');
+        let videoWrapper = document.getElementById('videoWrapper');
+        let playButton = document.querySelector('.video-preview__play');
 
         function openVideoModal() {
-            var iframe = document.createElement('iframe');
+            let iframe = document.createElement('iframe');
             iframe.setAttribute('width', '100%');
             iframe.setAttribute('height', '500');
             iframe.setAttribute('src', 'https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1');
