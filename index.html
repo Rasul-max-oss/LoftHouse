@@ -320,14 +320,14 @@
             modalImage.src = images[index].src;
             modalImage.alt = images[index].alt;
             modalCaption.textContent = images[index].title;
-            modal.style.display = 'block';
+            modal.classList.add('modal--open');
             document.body.style.overflow = 'hidden';
             updateButtons();
         }
 
         // Функция закрытия модального окна
         function closeModal() {
-            modal.style.display = 'none';
+            modal.classList.remove('modal--open');
             document.body.style.overflow = '';
         }
 
