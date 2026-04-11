@@ -426,15 +426,35 @@ ul {
     gap: 40px;
 }
 
-.district-map__image {
+.district-map__iframe-wrapper {
     border-radius: 4px;
     overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
 }
 
-.district-map__image img {
+.district-map__iframe-wrapper iframe {
     display: block;
     width: 100%;
-    height: auto;
+    height: 450px;
+    border: none;
+    filter: grayscale(30%) contrast(1.05);
+    transition: filter 0.3s ease;
+}
+
+.district-map__iframe-wrapper iframe:hover {
+    filter: grayscale(0%) contrast(1);
+}
+
+@media (max-width: 768px) {
+    .district-map__iframe-wrapper iframe {
+        height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .district-map__iframe-wrapper iframe {
+        height: 250px;
+    }
 }
 
 /* ===== CTA ===== */
